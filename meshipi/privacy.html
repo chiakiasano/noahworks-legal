@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>プライバシーポリシー | メシピ · Noah Works</title>
+<style>
+:root { --text: #2b2522; --muted: #6b625d; --bg: #fbf7f2; --card: #ffffff; --line: #e7ddd3; --accent: #a33d1b; }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #f2ece7; --muted: #b9aea7; --bg: #1c1917; --card: #26211e; --line: #3d3530; --accent: #f2a27c; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.85;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; }
+a { color: var(--accent); text-underline-offset: 2px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem 1rem; border-radius: 8px; z-index: 1; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+header { padding-top: 1.25rem; display: flex; align-items: baseline; gap: .6rem; }
+header a { color: var(--text); font-weight: 700; font-size: 1.15rem; text-decoration: none; padding: .5rem 0; }
+header span { color: var(--muted); font-size: .9rem; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 1.25rem 0 1rem; }
+h2 { font-size: 1.15rem; line-height: 1.5; margin: 2.25rem 0 .5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+p { margin: .75rem 0; }
+ul, ol { padding-left: 1.5rem; margin: .75rem 0; }
+li { margin: .35rem 0; }
+.date { margin-top: 2.5rem; color: var(--muted); }
+footer { margin-top: 3rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+footer nav a { display: inline-block; padding: .6rem 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+<header><a href="./">メシピ</a><span>Noah Works</span></header>
+<main id="main">
+<h1>プライバシーポリシー</h1>
+<p>Noah Works（以下「当方」）は、iOS アプリ「メシピ」（以下「本アプリ」）で扱う利用者の情報について、次のとおり定めます。</p>
+<p>本アプリには、会員登録やログインの仕組みがありません。当方は、利用者の情報を集めるためのサーバーを持っていません。利用者が作ったレシピや写真を、当方が見たり、売ったり、広告に使ったりすることはありません。</p>
+
+<h2>1. 端末に保存する情報</h2>
+<p>次の情報は、利用者の iPhone・iPad の中に保存します。当方は、これらを見ることができません。</p>
+<ul>
+<li>作ったレシピ（料理名・人数・調理時間・材料・分量・作り方。解析し直したときの、前の結果の控えを含みます）、利用者が付けた写真、お気に入り</li>
+<li>YouTube から取得した動画の題名・チャンネル名・サムネイル画像の URL・長さ（「3. YouTube API サービス」をご覧ください）</li>
+<li>共有の機能で本アプリに送られた動画の URL（レシピを作るまでの間）</li>
+<li>はじめの同意の状態と、本アプリの設定</li>
+</ul>
+<p>動画の概要欄の本文は、レシピを作るときに使うだけで、保存しません。本アプリを削除すると、これらの情報も端末から消えます（「5. お試しと利用回数の記録」を除きます）。</p>
+
+<h2>2. AI による解析（Google の Gemini）</h2>
+<p>レシピを作るとき、次の情報を、Google の Firebase AI Logic を通じて、Google の AI（Gemini API）に送ります。</p>
+<ul>
+<li>動画の URL（Gemini がその動画を読み取ります。本アプリが動画をダウンロードすることはありません）</li>
+<li>YouTube から取得した、動画の概要欄と長さ</li>
+</ul>
+<p>作ったレシピは、利用者の端末に保存します。送った情報は、Google のプライバシーポリシーと Gemini API の利用規約に従って、Google が扱います。当方は、Firebase の管理画面で、解析の件数やエラーの数などの集計を見ることがありますが、送った内容や作ったレシピの中身は見ません。</p>
+
+<h2>3. YouTube API サービス</h2>
+<p>本アプリは、YouTube API サービスを使っています。</p>
+<ul>
+<li>動画の題名・チャンネル名・サムネイル・長さ・概要欄を取得するために、動画の ID を YouTube（Google）に送ります。</li>
+<li>取得した題名・チャンネル名・サムネイル・長さは、端末に保存し、30日ごとに YouTube から取り直します。動画が削除・非公開になったときや、30日の間に取り直せなかったときは、これらの情報を消します。</li>
+<li>動画の再生には、YouTube の埋め込みプレーヤーを使います。プレーヤーでは、YouTube（Google）が Cookie などの技術を使って、利用者の端末に情報を保存したり、端末から情報を集めたりすることがあります。また、YouTube が、動画とともに広告などのコンテンツを表示することがあります。</li>
+<li>本アプリは、利用者の Google アカウントにはアクセスしません。</li>
+</ul>
+<p>YouTube での情報の扱いは、<a href="https://www.google.com/policies/privacy">Google プライバシーポリシー</a>に従います。本アプリを使うと、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に同意したことになります。</p>
+
+<h2>4. 不正な利用を防ぐための確認</h2>
+<p>レシピを作る前に、本物のメシピから送られた要求であることを確かめるため、Google の Firebase App Check と、Apple の App Attest を使います。このとき、Apple が発行する確認用のデータと、端末の種類・OS・アプリの ID などの技術的な情報が、Google に送られます。また、Firebase AI Logic は、仕組みの版、AI のモデル名、アプリの ID と版を Google に送ります。氏名やメールアドレスなど、利用者を直接特定できる情報は含まれません。</p>
+
+<h2>5. お試しと利用回数の記録</h2>
+<p>お試しの残りと、有料プランで使った回数は、端末のキーチェーンに記録します。iCloud キーチェーンを使っている場合は、同じ Apple アカウントの端末の間で、iCloud を通じて同期されます。当方は、この記録を見ることができません。お試しを何度も使えないようにするため、この記録は本アプリを削除しても残ります。</p>
+
+<h2>6. 有料プランの購入</h2>
+<p>有料プランの購入・支払い・更新・解約・返金は、Apple の App Store で行われます。当方は、カード番号などの支払いの情報を受け取りません。本アプリは、有料プランの状態（期限など）を、端末の中で Apple の仕組み（StoreKit）を使って確かめます。Apple での情報の扱いは、<a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a>に従います。</p>
+
+<h2>7. 広告・分析・トラッキング</h2>
+<p>本アプリには、当方が入れた広告や、利用状況を分析するツールはありません。他社のアプリや Web サイトをまたいで利用者を追跡（トラッキング）することもありません。なお、「3. YouTube API サービス」のとおり、YouTube のプレーヤーでは、YouTube が広告を表示することがあります。</p>
+<p>利用者が Apple に対して、App の開発元との共有を許可している場合、当方は Apple から、個人を特定しない形のクラッシュの情報や利用状況の統計を受け取ることがあります。</p>
+
+<h2>8. 情報を送る外部の事業者</h2>
+<ul>
+<li>Google LLC：Firebase AI Logic と Gemini API（2）、YouTube API サービスと埋め込みプレーヤー（3）、Firebase App Check（4）</li>
+<li>Apple Inc.：App Attest（4）、iCloud キーチェーン（5）、App Store での購入（6）</li>
+</ul>
+<p>法令に基づく場合を除き、これら以外の第三者に、利用者の情報を提供しません。</p>
+<p>各事業者のポリシー：<a href="https://www.google.com/policies/privacy">Google プライバシーポリシー</a>、<a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a>、<a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a></p>
+
+<h2>9. 対象の年齢</h2>
+<p>本アプリは、18歳以上の方を対象としています。18歳未満の方は使わないでください。</p>
+
+<h2>10. 情報の削除</h2>
+<p>レシピや写真は、本アプリの中でいつでも削除できます。本アプリを削除すると、端末の中の情報も消えます（「5. お試しと利用回数の記録」を除きます）。当方は、利用者の情報をサーバーに持っていないため、当方の側で消す情報はありません。Google や Apple が扱う情報については、それぞれの事業者のポリシーをご覧ください。</p>
+
+<h2>11. このポリシーの変更</h2>
+<p>このポリシーを変更するときは、このページでお知らせします。広告を表示するようにするなど、情報の扱いが大きく変わるときは、前もって本アプリの中やこのページでお知らせします。</p>
+
+<h2>お問い合わせ</h2>
+<p>情報の扱いについてのご質問は、次の宛先までご連絡ください。<br>Noah Works　<a href="mailto:noahworks.app@gmail.com">noahworks.app@gmail.com</a></p>
+
+<p class="date">制定日：2026年11月25日</p>
+</main>
+<footer>
+<nav aria-label="メシピのページ"><a href="./">サポート</a><a href="./terms.html">利用規約</a><a href="./privacy.html">プライバシーポリシー</a></nav>
+<p>Noah Works</p>
+</footer>
+</body>
+</html>
